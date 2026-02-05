@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khan Tours & Travels</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ["Poppins", "ui-sans-serif", "system-ui"],
+            },
+            colors: {
+              brand: {
+                50: "#eef8ff",
+                100: "#d8eeff",
+                500: "#1570ef",
+                700: "#0f4fb0",
+                900: "#07254b",
+              },
+            },
+            boxShadow: {
+              glow: "0 20px 80px rgba(21,112,239,0.28)",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    />
+  </head>
+  <body class="bg-slate-950 text-slate-100 font-display">
+    <div id="root"></div>
+
+    <script type="module">
+      import React from "https://esm.sh/react@18.3.1";
+      import { createRoot } from "https://esm.sh/react-dom@18.3.1/client";
+
+      const packages = [
+        { name: "South Package", note: "Temple towns, hills, and heritage in one route." },
+        { name: "Mysore City Local Tours", note: "Palace, zoo, markets, and local sightseeing." },
+        { name: "All India Tours Packages", note: "Custom multi-city journeys across India." },
+        { name: "Mysore Bangalore One Way Trips", note: "Safe and comfortable intercity transfers." },
+        { name: "Kerala Wayanad Trips", note: "Tea gardens, waterfalls, and scenic roads." },
+        { name: "Coorg Packages", note: "Coffee estate stays and nature experiences." },
+        { name: "Ooty Packages", note: "Hill-station getaways with curated plans." },
+        { name: "8 Hour / 80 KM Package", note: "Ideal for flexible city and nearby travel." },
+        { name: "4 Hour / 40 KM Package", note: "Quick and affordable local trips." },
+        { name: "Goa Packages", note: "Beach holidays, fun activities, and stay options." },
+      ];
+
+      const highlights = [
+        "Experienced local drivers",
+        "Clean and comfortable vehicles",
+        "Hotel, resort & homestay booking support",
+        "Flexible plans for family and group tours",
+      ];
+
+      function App() {
+        return React.createElement(
+          "div",
+          { className: "min-h-screen" },
+          React.createElement(
+            "header",
+            {
+              className:
+                "relative isolate overflow-hidden border-b border-white/10 bg-gradient-to-br from-brand-900 via-slate-900 to-slate-950",
+            },
+            React.createElement("img", {
+              src: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1800&q=80",
+              alt: "Mountain road travel",
+              className: "absolute inset-0 h-full w-full object-cover opacity-35",
+            }),
+            React.createElement("div", {
+              className: "absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/70 to-brand-900/30",
+            }),
+            React.createElement(
+              "nav",
+              { className: "relative mx-auto flex max-w-7xl items-center justify-between px-6 py-5" },
+              React.createElement("p", { className: "text-sm font-semibold tracking-wide text-brand-100" }, "www.KHAN555@743.com"),
+              React.createElement(
+                "a",
+                {
+                  href: "tel:7019795616",
+                  className: "rounded-full border border-brand-100/40 bg-brand-500/20 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-brand-50 backdrop-blur hover:bg-brand-500/35",
+                },
+                "Call: 7019795616"
+              )
+            ),
+            React.createElement(
+              "section",
+              { className: "relative mx-auto grid max-w-7xl gap-10 px-6 pb-16 pt-8 md:grid-cols-2 md:items-center md:pb-24" },
+              React.createElement(
+                "div",
+                null,
+                React.createElement("p", { className: "mb-4 inline-flex rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brand-50" }, "Premium Tours & Travels"),
+                React.createElement("h1", { className: "text-4xl font-extrabold leading-tight text-white md:text-6xl" }, "Beautiful journeys start with Khan Tours & Travels"),
+                React.createElement("p", { className: "mt-5 max-w-xl text-slate-200 md:text-lg" }, "Plan your perfect trip with trusted service for Mysore local tours, South India circuits, hill station holidays, and custom all-India travel packages."),
+                React.createElement(
+                  "div",
+                  { className: "mt-7 flex flex-wrap gap-4" },
+                  React.createElement("a", { href: "#packages", className: "rounded-xl bg-brand-500 px-6 py-3 text-sm font-semibold text-white shadow-glow transition hover:bg-brand-700" }, "Explore Packages"),
+                  React.createElement("a", { href: "#contact", className: "rounded-xl border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20" }, "Book Now")
+                )
+              ),
+              React.createElement(
+                "div",
+                { className: "rounded-3xl border border-white/15 bg-slate-900/70 p-6 backdrop-blur" },
+                React.createElement("h2", { className: "text-xl font-bold text-white" }, "Why travelers choose us"),
+                React.createElement(
+                  "ul",
+                  { className: "mt-4 space-y-3" },
+                  ...highlights.map((item) =>
+                    React.createElement(
+                      "li",
+                      { key: item, className: "flex items-start gap-3 text-sm text-slate-200" },
+                      React.createElement("span", { className: "mt-1 inline-block h-2.5 w-2.5 rounded-full bg-brand-500" }),
+                      React.createElement("span", null, item)
+                    )
+                  )
+                ),
+                React.createElement("p", { className: "mt-6 text-sm font-semibold text-brand-100" }, "Any enquiry tours and travels, please call us directly.")
+              )
+            )
+          ),
+          React.createElement(
+            "main",
+            { className: "mx-auto max-w-7xl px-6 py-14" },
+            React.createElement(
+              "section",
+              { id: "packages" },
+              React.createElement("div", { className: "mb-8 flex flex-wrap items-end justify-between gap-4" },
+                React.createElement("div", null,
+                  React.createElement("h2", { className: "text-3xl font-bold text-white" }, "Top Tour Packages"),
+                  React.createElement("p", { className: "mt-2 text-slate-300" }, "Choose from curated plans designed for comfort, value, and unforgettable memories.")
+                ),
+                React.createElement("span", { className: "rounded-full border border-white/15 px-4 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-brand-100" }, "10 Popular Options")
+              ),
+              React.createElement(
+                "div",
+                { className: "grid gap-5 sm:grid-cols-2 xl:grid-cols-3" },
+                ...packages.map((pkg, index) =>
+                  React.createElement(
+                    "article",
+                    { key: pkg.name, className: "group rounded-3xl border border-white/10 bg-slate-900/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-brand-500/70 hover:shadow-glow" },
+                    React.createElement("p", { className: "text-xs font-semibold uppercase tracking-[0.15em] text-brand-100" }, `Package ${index + 1}`),
+                    React.createElement("h3", { className: "mt-2 text-lg font-bold text-white" }, pkg.name),
+                    React.createElement("p", { className: "mt-2 text-sm text-slate-300" }, pkg.note)
+                  )
+                )
+              )
+            ),
+            React.createElement(
+              "section",
+              { className: "mt-12 grid gap-6 lg:grid-cols-2" },
+              React.createElement(
+                "div",
+                { className: "overflow-hidden rounded-3xl border border-white/10 bg-slate-900/60" },
+                React.createElement("img", {
+                  src: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80",
+                  alt: "Scenic valley destination",
+                  className: "h-64 w-full object-cover",
+                }),
+                React.createElement("div", { className: "p-6" },
+                  React.createElement("h3", { className: "text-2xl font-bold text-white" }, "Booking Support Services"),
+                  React.createElement("p", { className: "mt-3 text-slate-300" }, "We assist with hotel bookings, resort stays, and homestay reservations to complete your travel plan without stress.")
+                )
+              ),
+              React.createElement(
+                "div",
+                { id: "contact", className: "rounded-3xl border border-brand-500/40 bg-gradient-to-br from-brand-900/60 to-slate-900 p-7" },
+                React.createElement("h3", { className: "text-2xl font-bold text-white" }, "Contact for Enquiry & Booking"),
+                React.createElement("p", { className: "mt-3 text-slate-200" }, "Call us for South package, Mysore local tours, Bangalore one-way trip, Kerala-Wayanad, Coorg, Ooty, Goa, and custom all-India travel needs."),
+                React.createElement("div", { className: "mt-6 space-y-3" },
+                  React.createElement("a", { href: "tel:7019795616", className: "block rounded-xl bg-white/10 px-4 py-3 text-lg font-semibold text-brand-50 hover:bg-white/20" }, "7019795616"),
+                  React.createElement("a", { href: "tel:7353468666", className: "block rounded-xl bg-white/10 px-4 py-3 text-lg font-semibold text-brand-50 hover:bg-white/20" }, "7353468666")
+                )
+              )
+            )
+          ),
+          React.createElement("footer", { className: "border-t border-white/10 py-6 text-center text-sm text-slate-400" }, "© Khan Tours & Travels — Safe journeys, happy memories.")
+        );
+      }
+
+      createRoot(document.getElementById("root")).render(React.createElement(App));
+    </script>
+  </body>
+</html>
